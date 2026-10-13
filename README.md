@@ -1,4 +1,4 @@
-# Bookstore-Terminal-Application
+# Bookstore Terminal Application
 A terminal-based bookstore application where users can register, browse books by subject or search by author/title, add books to a cart, and check out with invoice generation.
 
 ## Features
@@ -17,7 +17,7 @@ A terminal-based bookstore application where users can register, browse books by
 + `orders`: order header (userid, order_no, received, shipped, shipAddress, shipCity, shipState, shipZip)
 + `odetails`: order details (order_no, isbn, qty, price)
 
-## Tools Used
+## Tech Stack
 + Python
 + MySQL
 
